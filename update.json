@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": 1793897503,
-      "filename": "vmax_joan-userdebug-20261105165143-signed-ota.zip",
-      "id": "57e895821d0e358a456200b39b7cfe98573c2946ed9d2aa02a7ec78592078960",
+      "datetime": 1795901269,
+      "filename": "vmax_joan-userdebug-20261128212748-signed-ota.zip",
+      "id": "c21b41623bd164137ff544159fa02547babb37d9873cf422dd4d26823e7407da",
       "romtype": "release",
-      "size": 1060249669,
-      "url": "https://github.com/cLick1338/vmax/releases/download/20261105165143/vmax_joan-userdebug-20261105165143-signed-ota.zip",
+      "size": 1066355946,
+      "url": "https://github.com/cLick1338/vmax/releases/download/20261128212748/vmax_joan-userdebug-20261128212748-signed-ota.zip",
       "version": "22.2"
     }
   ]
